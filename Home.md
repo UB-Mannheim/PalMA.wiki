@@ -7,6 +7,32 @@ FAQ English
 FAQ German
 ----------
 
+###Die PalMA-Station startet sporadisch nicht oder ist plötzlich nicht mehr ansprechbar.
+Mit schneller Hardware (bei uns Intel NUC) kann es vorkommen, dass der normalerweise installierte NetworkManager es nicht schafft, die Netzwerkverbindung beim Start korrekt aufzubauen.
+
+Wir haben bei uns das Paket network-manager entfernt
+und die Netzwerkkonfiguration klassisch vorgenommen:
+
+    # cat /etc/network/interfaces
+    # This file describes the network interfaces available on your system
+    # and how to activate them. For more information, see interfaces(5).
+
+    # The loopback network interface
+    auto lo
+    iface lo inet loopback
+
+    # The primary network interface
+    allow-hotplug eth0
+    iface eth0 inet dhcp
+
+Damit starten die Stationen sehr zuverlässig. Eine weitere Störquelle
+ist der avahi-daemon - das entsprechende Pakete haben wir ebenfalls
+entfernt. Vorher konnte es vorkommen, dass eine Stationen mitten im
+Betrieb spontan beschlossen hat, eine neue IP-Adresse einzustellen (und
+war dann natürlich nicht mehr erreichbar). Bei rund 30 Stationen kam das
+etwa einmal pro Woche vor.
+
+
 ###PalMA zeigt nur ein Fenster mit einer URL.
 Dann ist eine ältere Version des Browsers `dwb` installiert.
 Ein Fehler, der erst in neueren Versionen behoben ist, bewirkt,
