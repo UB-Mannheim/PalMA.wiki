@@ -4,6 +4,10 @@ Welcome to the PalMA wiki!
 FAQ English
 -----------
 
+### Who uses PalMA?
+* [Mannheim University Library](http://www.bib.uni-mannheim.de/1.html?&L=1) / [Universitätsbibliothek Mannheim](http://www.bib.uni-mannheim.de/)
+* Others (please add your institution or send us an e-mail to get added)
+
 FAQ German
 ----------
 
