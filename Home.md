@@ -79,3 +79,17 @@ Für die Anzeige der URL wird die Position ähnlich festgelegt.
 Alternativ könnte man natürlich auch das Screensaver-Bild per HTML-Code
 aus einzelnen Text- und Grafikelementen aufbauen -
 das erleichtert die Positionierung von QR-Code und URL sehr.
+
+
+###Wie kann man eine PalMA-Station automatisch ein- und ausschalten?
+Ein Linux-Rechner lässt sich mit dem Befehl `poweroff` ausschalten.
+Man kann diesen Befehl zeitgesteuert durch `cron` aufrufen.
+Die UB Mannheim verwendet statt `cron` das wesentlich mächtigere `cfengine`,
+mit dem auch komplexere Szenarien (Feiertage, mehrtägige Schließung)
+realisiert werden können.
+
+Einschalten lassen sich PalMA-Stationen entweder zu einer festen Zeit
+per BIOS-Konfiguration oder über Ethernet mit Hilfe von Wake-on-LAN.
+Die UB Mannheim verwendet auch hier `cfengine` auf einem durchlaufenden
+Linux-Rechner, der alle PalMA-Stationen nach bestimmten Regeln per
+Wake-on-LAN aufweckt.
