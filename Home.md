@@ -97,3 +97,47 @@ per BIOS-Konfiguration oder über Ethernet mit Hilfe von Wake-on-LAN.
 Die UB Mannheim verwendet auch hier `cfengine` auf einem durchlaufenden
 Linux-Rechner, der alle PalMA-Stationen nach bestimmten Regeln per
 Wake-on-LAN aufweckt.
+
+
+###Ist PalMA eine VNC Applikation?
+Technisch ist PalMA eine Web-Applikation, die eine ganze Reihe von anderen
+Linux-Applikationen verwendet, beispielsweise LibreOffice zur Anzeige von
+Office-Dokumenten. VNC wird verwendet, um Bildschirminhalte mitgebrachter
+Geräte (hier insbesondere Notebooks mit Windows, Mac OS X und Linux)
+anzuzeigen.
+
+
+###Läuft PalMA auch auf ARM-basierten Mini-Rechnern?
+Im Vergleich zu Intel-basierten Mini-PCs benötigen ARM-basierte
+Mini-Rechner viel weniger elektrische Leistung, typisch 2 bis 5 Watt
+statt 10 Watt.
+
+Mit dem Raspberry Pi 1 läuft PalMA mit Einschränkungen: Office-Dokumente
+können nicht in vernünftiger Zeit geladen werden, da LibreOffice zu viel
+Arbeitsspeicher und Prozessorleistung benötigt.
+
+Anders könnte das mit dem Raspberry Pi 2 aussehen. Mit 1 GB RAM und
+einem 900 MHz Quadcore-Prozessor sollte da auch LibreOffice laufen.
+
+Technisch sind alle aktuellen Modelle des Raspberry Pi auf Full HD
+Auflösungen beschränkt (was in den meisten Fällen ausreicht).
+
+Der MINIX NEO X8-H Plus beherrscht laut Datenblatt auch 4K Auflösungen
+(zumindest mit 30 Hz), hat 2 GB RAM und ist noch schneller als der
+Raspberry Pi 2.
+
+
+###Was ist mit AirPlay oder Miracast?
+AirPlay ist der von Apple entwickelte Standard für Mirroring per WLAN,
+Miracast bietet diese Funktionalität für Googles Android.
+
+Beide Protokolle sind proprietär (keine freie Imeplementierung) und
+herstellerspezifisch (daher nur bedingt auf anderen Betriebssystemen
+unterstützt). Sie sind für kleine abgeschlossene Netze wie das heimische
+Wohnzimmer oder einen Konferenzraum mit bekannten Nutzern gut
+geeignet, leider aber nicht zum Einsatz in einem universitären Netz
+mit vielen Studierenden.
+
+Prinzipiell könnte PalMA so erweitert werden, dass es AirPlay unterstützt.
+Pro Station wären Lizenzkosten zwischen 10 und 20 € zu zahlen.
+Der Entwicklungsaufwand für diese Erweiterung wäre aber erheblich.
