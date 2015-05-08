@@ -11,6 +11,9 @@ FAQ English
 FAQ German
 ----------
 
+###Wie sicher ist PalMA?
+PalMA wurde für den Einsatz in einem Intranet entwickelt, nicht für Rechnernetze mit direktem Zugang aus dem Internet. Ein typisches Umfeld ist das Campus-Netzwerk einer Universität, in dem Benutzer nur nach Anmeldung (über WLAN) Zugang haben. Jede unzulässige Nutzung könnte in einem derartigen Netzwerk über Protokolldateien und IP-Adresse einer Person oder einem festen Arbeitsplatz zugeordnet werden. Trotzdem versuchen wir, PalMA möglichst sicher zu programmieren. Beispielsweise wird der direkte Zugriff auf die Datenbank oder das Upload-Verzeichnis unterbunden, wenn der Webserver so konfiguriert ist, dass er die Datei .htaccess auswertet.
+
 ###Die Desktopfreigabe nutzt nur einen kleinen Teil des PalMA-Monitors.
 Die Desktopfreigabe wird zunächst mit der Originalauflösung angezeigt.
 Im Extremfall eines kleinen Netbooks wären das 1024 x 600 Pixel,
