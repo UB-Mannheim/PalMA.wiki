@@ -118,16 +118,18 @@ statt 10 Watt.
 Mit dem Raspberry Pi 1 läuft PalMA mit Einschränkungen: Office-Dokumente
 können nicht in vernünftiger Zeit geladen werden, da LibreOffice zu viel
 Arbeitsspeicher und Prozessorleistung benötigt.
+Bildschirmfreigabe ohne Zoom ist aber möglich.
 
-Anders könnte das mit dem Raspberry Pi 2 aussehen. Mit 1 GB RAM und
-einem 900 MHz Quadcore-Prozessor sollte da auch LibreOffice laufen.
+Anders sieht das mit dem Raspberry Pi 2 aus. Dank 1 GB RAM und einem
+900 MHz Quadcore-Prozessor läuft auch LibreOffice, und man kann eine
+vollwertige PalMA-Station damit betreiben.
 
 Technisch sind alle aktuellen Modelle des Raspberry Pi auf Full HD
 Auflösungen beschränkt (was in den meisten Fällen ausreicht).
 
 Der MINIX NEO X8-H Plus beherrscht laut Datenblatt auch 4K Auflösungen
 (zumindest mit 30 Hz), hat 2 GB RAM und ist noch schneller als der
-Raspberry Pi 2.
+Raspberry Pi 2. Tests mit Linux und PalMA stehen noch aus.
 
 
 ###Was ist mit AirPlay oder Miracast?
