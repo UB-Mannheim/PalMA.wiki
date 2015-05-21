@@ -1,6 +1,8 @@
 Frequently Asked Questions
 --------------------------
 
+
+
 # How secure is PalMA?
 
 PalMA has been developed for use in an intranet, not for networks with direct
@@ -15,6 +17,9 @@ notwithstanding, we are striving for making PalMA as secure as possible.
 For example, access to the database and uploaded files is denied
 if the Apache web server has been configured to comply with the access control
 restrictions defined in the `.htaccess`.
+
+
+
 
 # Once in a while, the PalMA device will not start or suddenly stop responding. Why?
 
@@ -47,6 +52,9 @@ assigning themselves a new IP address (and therefore losing connection of
 course). Once per week, one of the 30 PalMA stations used to mysteriously fail
 until we discovered `avahi-daemon`  as the culprit and removed it.
 
+
+
+
 # Why is PalMA only showing a single Window with a URL?
 
 This means that the installed version of the WWW browser `dwb` is out of date.
@@ -59,6 +67,9 @@ configuration file
 and add the following line to the end of the file:
 
     single-instance=false
+
+
+
 
 # How can I adapt the positions of the QR code according to the palma*png files in `screensaver.php`?
 
@@ -82,4 +93,22 @@ The display of the URI is similarly handled in CSS.
 
 Alternatively, one could construct the screensaver image using HTML code by combining HTML blocks
 and images -- this can significantly simplify the correct positioning of QR code and URL.
+
+
+# How can I automatically turn on/turn off a PalMA station?
+
+The Linux command to shutdown is `poweroff`. This command can be scheduled
+using the [`cron`](http://en.wikipedia.org/wiki/cron) system.
+
+Mannheim University Library is using the vastly more powerful
+[`CFEngine`](http://en.wikipedia.org/wiki/CFEngine) that can also handle
+complex scenarios such as holidays or multi-day library closures.
+
+To automatically turn on a PalMA station, either schedule a fixed time in the
+machine's `BIOS` or send a
+[Wake-on-LAN](http://en.wikipedia.org/wiki/Wake-on-LAN) package via Ethernet.
+
+At Mannheim University Library, we again use CFEngine for this purpose: Every
+morning, a continually running Linux server iterates through a list of all
+PalMA stations and wakes them up using Wake-on-LAN according to specific rules.
 
