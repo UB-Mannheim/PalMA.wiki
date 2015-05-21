@@ -3,7 +3,7 @@ Frequently Asked Questions
 
 
 
-# How secure is PalMA?
+## How secure is PalMA?
 
 PalMA has been developed for use in an intranet, not for networks with direct
 connection to the Internet.
@@ -21,7 +21,7 @@ restrictions defined in the `.htaccess`.
 
 
 
-# Once in a while, the PalMA device will not start or suddenly stop responding. Why?
+## Once in a while, the PalMA device will not start or suddenly stop responding. Why?
 
 When employing fast hardware, such as the [Intel
 NUC](http://en.wikipedia.org/wiki/Next_Unit_of_Computing) line of small form
@@ -55,7 +55,7 @@ until we discovered `avahi-daemon`  as the culprit and removed it.
 
 
 
-# Why is PalMA only showing a single Window with a URL?
+## Why is PalMA only showing a single Window with a URL?
 
 This means that the installed version of the WWW browser `dwb` is out of date.
 An bug [fixed in the newest version](https://packages.debian.org/jessie/dwb)
@@ -71,7 +71,7 @@ and add the following line to the end of the file:
 
 
 
-# How can I adapt the positions of the QR code according to the palma*png files in `screensaver.php`?
+## How can I adapt the positions of the QR code according to the palma*png files in `screensaver.php`?
 
 The script `theme/ub-mannheim/lc/screensaver.php` is loading two images in the
 `<body>` of the HTML. Only one of them is visible though.
@@ -96,7 +96,7 @@ and images -- this can significantly simplify the correct positioning of QR code
 
 
 
-# How can I automatically turn on/turn off a PalMA station?
+## How can I automatically turn on/turn off a PalMA station?
 
 The Linux command to shutdown is `poweroff`. This command can be scheduled
 using the [`cron`](http://en.wikipedia.org/wiki/cron) system.
@@ -116,7 +116,7 @@ PalMA stations and wakes them up using Wake-on-LAN according to specific rules.
 
 
 
-# Is PalMA a VNC application?
+## Is PalMA a VNC application?
 
 PalMA is a web application that uses a variety of Linux applications in the
 background, such as [LibreOffice](http://en.wikipedia.org/wiki/LibreOffice),
@@ -129,7 +129,7 @@ and Linux).
 
 
 
-# Can PalMA be deployed on ARM-based mini computers?
+## Can PalMA be deployed on ARM-based mini computers?
 
 In comparison with Intel's small form factor PCs, ARM-based mini computers
 consume far less energy, typically between 2 and 5 watts, compared to 10 watts
@@ -152,3 +152,30 @@ Plus](http://www.minix.com.hk/Products/NEO-X8-H-Plus-Android-TV.html) Android
 TV box is capable of 4K resolutions and with 2GB of RAM and 2GHz of CPU much
 faster than a Raspberry Pi. We are still investigating into using the NEO X8 as
 a PalMA station.
+
+
+
+
+## What about AirPlay and Miracast?
+
+AirPlay ist der von Apple entwickelte Standard für Mirroring per WLAN,
+Miracast bietet diese Funktionalität für Googles Android.
+
+AirPlay is protocol for sharing (among other data) screens with other Airplay
+clients using WiFi. Miracast offers the same functionality for Google's Android
+operating system.
+
+Both protocols are proprietary (there are no free implementations) and
+vendor-specific (targeting only a limited range of operating systems). They are
+well-suited for small-scale between predetermined, homogenous clients, such as
+a smart home network or a conference room. For a large-scale network with a
+very diverse userbase like a University network, no proprietary solution fits
+the bill.
+
+Prinzipiell könnte PalMA so erweitert werden, dass es AirPlay unterstützt.
+Pro Station wären Lizenzkosten zwischen 10 und 20 € zu zahlen.
+Der Entwicklungsaufwand für diese Erweiterung wäre aber erheblich.
+
+In principle, PalMA can be extended to support Airplay in the future. The
+license fees per Palma station would be between 10 and 20 Euros and would
+require extensive development efforts.
