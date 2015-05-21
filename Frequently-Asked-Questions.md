@@ -1,6 +1,14 @@
 Frequently Asked Questions
 --------------------------
 
+* [How secure is PalMA?](#how-secure-is-palma)
+* [Once in a while, the PalMA device will not start or suddenly stop responding. Why?](#once-in-a-while-the-palma-device-will-not-start-or-suddenly-stop-responding-why)
+* [Why is PalMA only showing a single Window with a URL?](#why-is-palma-only-showing-a-single-window-with-a-url)
+* [How can I adapt the positions of the QR code according to the palma*png files in screensaver.php?](#how-can-i-adapt-the-positions-of-the-qr-code-according-to-the-palmapng-files-in-screensaverphp)
+* [How can I automatically turn on/turn off a PalMA station?](#how-can-i-automatically-turn-onturn-off-a-palma-station)
+* [Is PalMA a VNC application?](#is-palma-a-vnc-application)
+* [Can PalMA be deployed on ARM-based mini computers?](#can-palma-be-deployed-on-arm-based-mini-computers)
+* [What about AirPlay and Miracast?](#what-about-airplay-and-miracast)
 
 
 ## How secure is PalMA?
