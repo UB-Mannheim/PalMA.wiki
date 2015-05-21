@@ -95,6 +95,7 @@ Alternatively, one could construct the screensaver image using HTML code by comb
 and images -- this can significantly simplify the correct positioning of QR code and URL.
 
 
+
 # How can I automatically turn on/turn off a PalMA station?
 
 The Linux command to shutdown is `poweroff`. This command can be scheduled
@@ -112,3 +113,16 @@ At Mannheim University Library, we again use CFEngine for this purpose: Every
 morning, a continually running Linux server iterates through a list of all
 PalMA stations and wakes them up using Wake-on-LAN according to specific rules.
 
+
+
+
+# Is PalMA a VNC application?
+
+PalMA is a web application that uses a variety of Linux applications in the
+background, such as [LibreOffice](http://en.wikipedia.org/wiki/LibreOffice),
+[Zathura](https://pwmt.org/projects/zathura/) or
+[VLC](http://www.videolan.org/vlc/index.html).
+
+[VNC](http://en.wikipedia.org/wiki/Virtual_Network_Computing) is used to
+display the screens of users' devices (esp. notebooks running Windows, Mac OS X
+and Linux). 

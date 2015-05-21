@@ -90,6 +90,7 @@ das erleichtert die Positionierung von QR-Code und URL sehr.
 
 
 ###Wie kann man eine PalMA-Station automatisch ein- und ausschalten?
+
 Ein Linux-Rechner lässt sich mit dem Befehl `poweroff` ausschalten.
 Man kann diesen Befehl zeitgesteuert durch `cron` aufrufen.
 Die UB Mannheim verwendet statt `cron` das wesentlich mächtigere `cfengine`,
