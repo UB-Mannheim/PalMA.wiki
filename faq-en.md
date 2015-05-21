@@ -15,3 +15,71 @@ notwithstanding, we are striving for making PalMA as secure as possible.
 For example, access to the database and uploaded files is denied
 if the Apache web server has been configured to comply with the access control
 restrictions defined in the `.htaccess`.
+
+# Once in a while, the PalMA device will not start or suddenly stop responding. Why?
+
+When employing fast hardware, such as the [Intel
+NUC](http://en.wikipedia.org/wiki/Next_Unit_of_Computing) line of small form
+factor PCs, the Linux [NetworkManager](http://en.wikipedia.org/wiki/NetworkManager) sometimes fails
+to establish a connection on system start.
+
+A workaround is to remove the `network-manager` package (`sudo apt-get remove
+network-manager`) and set up connections manually by adding the following configuration
+to `/etc/network/interfaces`:
+
+    # cat /etc/network/interfaces
+    # This file describes the network interfaces available on your system
+    # and how to activate them. For more information, see interfaces(5).
+
+    # The loopback network interface
+    auto lo
+    iface lo inet loopback
+
+    # The primary network interface
+    allow-hotplug eth0
+    iface eth0 inet dhcp
+
+We also strongly recommend uninstalling the `avahi-daemon` package (`sudo
+apt-get remove avahi-daemon`). The Avahi-Daemon is a [zero-configuration
+networking](http://en.wikipedia.org/wiki/Zero-configuration_networking)
+implementation which can lead to PalMA stations suddenly and unexpectedly
+assigning themselves a new IP address (and therefore losing connection of
+course). Once per week, one of the 30 PalMA stations used to mysteriously fail
+until we discovered `avahi-daemon`  as the culprit and removed it.
+
+# Why is PalMA only showing a single Window with a URL?
+
+This means that the installed version of the WWW browser `dwb` is out of date.
+An bug [fixed in the newest version](https://packages.debian.org/jessie/dwb)
+prevented dwb from opening a second window for a new URL.
+
+There is a workaround to make every window use its own instance: Edit the
+configuration file
+[`settings/dwb/settings`](https://github.com/UB-Mannheim/PalMA/blob/master/settings/dwb/settings)
+and add the following line to the end of the file:
+
+    single-instance=false
+
+# How can I adapt the positions of the QR code according to the palma*png files in `screensaver.php`?
+
+The script `theme/ub-mannheim/lc/screensaver.php` is loading two images in the
+`<body>` of the HTML. Only one of them is visible though.
+
+Every image has an ID, in our case: `Variant1` and `Variant2`.
+
+The QR code has the ID `QR-Code`. Using this ID, the position can be set using CSS:
+
+    #Variant2 #QR-Code {
+        top: 22%;
+    }
+
+This defines the vertical position of the QR code for image 2 (=`Variant2`) to
+be offset from the top by 22 percent.
+
+I you examine the code more closely, you will find that we have already provided the CSS for up to five images.
+
+The display of the URI is similarly handled in CSS.
+
+Alternatively, one could construct the screensaver image using HTML code by combining HTML blocks
+and images -- this can significantly simplify the correct positioning of QR code and URL.
+
