@@ -166,9 +166,6 @@ a PalMA station.
 
 ## What about AirPlay and Miracast?
 
-AirPlay ist der von Apple entwickelte Standard für Mirroring per WLAN,
-Miracast bietet diese Funktionalität für Googles Android.
-
 AirPlay is protocol for sharing (among other data) screens with other Airplay
 clients using WiFi. Miracast offers the same functionality for Google's Android
 operating system.
@@ -179,10 +176,6 @@ well-suited for small-scale between predetermined, homogenous clients, such as
 a smart home network or a conference room. For a large-scale network with a
 very diverse userbase like a University network, no proprietary solution fits
 the bill.
-
-Prinzipiell könnte PalMA so erweitert werden, dass es AirPlay unterstützt.
-Pro Station wären Lizenzkosten zwischen 10 und 20 € zu zahlen.
-Der Entwicklungsaufwand für diese Erweiterung wäre aber erheblich.
 
 In principle, PalMA can be extended to support Airplay in the future. The
 license fees per Palma station would be between 10 and 20 Euros and would
