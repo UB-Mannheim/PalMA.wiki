@@ -9,6 +9,7 @@ Please check the [[Frequently Asked Questions page|Frequently Asked Questions]].
 ### Who uses PalMA?
 * [Mannheim University Library](http://www.bib.uni-mannheim.de/1.html?&L=1) / [Universitätsbibliothek Mannheim](http://www.bib.uni-mannheim.de/) – [PalMA](https://www.bib.uni-mannheim.de/1432.html)
 * [Württembergische Landesbibliothek Stuttgart](http://www.wlb-stuttgart.de/) – [EUGEN](http://www.wlb-stuttgart.de/service/information/computerarbeitsplaetze/eugen-gruppenarbeit-mit-mobilen-geraeten/)
+* [Badische Landesbibliothek] (http://www.blb-karlsruhe.de/)
 * Others (please add your institution or send us an e-mail to get added)
 
 FAQ German
