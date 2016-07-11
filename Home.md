@@ -130,6 +130,8 @@ Anders sieht das mit dem Raspberry Pi 2 aus. Dank 1 GB RAM und einem
 900 MHz Quadcore-Prozessor läuft auch LibreOffice, und man kann eine
 vollwertige PalMA-Station damit betreiben.
 
+Noch schneller und damit ebenfalls tauglich für PalMA ist der Raspberry Pi 3.
+
 Technisch sind alle aktuellen Modelle des Raspberry Pi auf Full HD
 Auflösungen beschränkt (was in den meisten Fällen ausreicht).
 
@@ -142,7 +144,7 @@ Raspberry Pi 2. Tests mit Linux und PalMA stehen noch aus.
 AirPlay ist der von Apple entwickelte Standard für Mirroring per WLAN,
 Miracast bietet diese Funktionalität für Googles Android.
 
-Beide Protokolle sind proprietär (keine freie Imeplementierung) und
+Beide Protokolle sind proprietär (keine freie Implementierung) und
 herstellerspezifisch (daher nur bedingt auf anderen Betriebssystemen
 unterstützt). Sie sind für kleine abgeschlossene Netze wie das heimische
 Wohnzimmer oder einen Konferenzraum mit bekannten Nutzern gut
