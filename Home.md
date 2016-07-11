@@ -108,6 +108,56 @@ Linux-Rechner, der alle PalMA-Stationen nach bestimmten Regeln per
 Wake-on-LAN aufweckt.
 
 
+###Probleme durch abgezogene HDMI-Kabel
+
+Abgezogene HDMI-Kabel sind leider eine Unsitte, die gelegentlich vorkommt.
+
+Bei abgezogenen HDMI-Kabeln sind zwei unterschiedliche Fälle
+zu betrachten:
+
+1. Kabel wird abgezogen, während PalMA bereits läuft.
+2. Kabel wurde abgezogen, bevor Rechner / PalMA startet.
+
+Im 1. Fall steckt man das Kabel wieder ein, und alles sollte funktionieren.
+
+Im 2. Fall startet Linux trotz fehlendem Monitor die beiden XServer für Desktop 0 (Linux GUI) und 1 (PalMA).
+
+Wenn man sich per ssh mit der PalMA-Station verbindet, dann sieht
+man mit `ps axf` die laufenden Prozesse, und in `/var/log/Xorg.1.log`
+das Protokoll des XServers für PalMA.
+
+In /var/log/Xorg.1.log sieht man auch, ob beim Start ein Monitor
+gefunden wurde: für alle vorhandenen Videoausgänge wird die
+sogenannte EDID angezeigt (z. B. "EDID for output HDMI1").
+Falls kein Monitor gefunden wurde, meldet der XServer
+"Unable to find connected outputs - setting 1024x768 initial framebuffer".
+
+Somit gibt es zwei Probleme: Der XServer stellt eine feste (falsche)
+Auflösung ein, und er aktiviert keinen Videoausgang. Nachträgliches
+Anschließen des Monitors ändert das nicht, weshalb der Monitor
+schwarz bleibt.
+
+Es ist sicher möglich, eine Konfiguration für Xorg zu basteln, die
+Auflösung und Videoausgang fest vorgeben, so dass der Monitor
+auch nachträglich angeschlossen werden kann.
+
+Einfacher ist aber ein Rechnerneustart nach Korrektur der Verkabelung,
+entweder direkt am Rechner per Schalter, per SSH, über die
+PalMA-Verwaltungsconsole (sofern installiert, Beispiel in
+theme/ub-mannheim/lc/console.php) oder automatisch.
+
+Werden die Stationen zeitgesteuert nachts ausgeschaltet und
+morgens per WLAN aufgeweckt, so funktioniert also spätestens dann
+jede Station mit angeschlossenem Monitor wieder.
+
+Denkbar wäre auch, die /var/log/Xorg.1.log per Skript zu überwachen.
+Falls kein Monitor gefunden wurde, könnte man den Rechner nach
+5 Minuten neu starten, oder man prüft, ob beim Anschließen des
+Monitors etwas in die Datei protokolliert wird,
+wartet darauf, und startet erst dann neu.
+
+
+
 ###Ist PalMA eine VNC Applikation?
 Technisch ist PalMA eine Web-Applikation, die eine ganze Reihe von anderen
 Linux-Applikationen verwendet, beispielsweise LibreOffice zur Anzeige von
