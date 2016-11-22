@@ -1,0 +1,1 @@
+There are currently no automated tests for the PalMA user interface.
