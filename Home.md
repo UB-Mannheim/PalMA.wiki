@@ -7,7 +7,9 @@ FAQ
 Please check the [[Frequently Asked Questions page|Frequently Asked Questions]] (English) or the page
 [[Fragen und Antworten]] (German).
 
-### Who uses PalMA?
+Who uses PalMA?
+---------------
+
 * [Mannheim University Library](http://www.bib.uni-mannheim.de/en/) / [Universitätsbibliothek Mannheim](http://www.bib.uni-mannheim.de/) – [PalMA](http://www.bib.uni-mannheim.de/arbeitsplaetze/palma-team-monitore/)
 * [Württembergische Landesbibliothek Stuttgart](http://www.wlb-stuttgart.de/) – [EUGEN](http://www.wlb-stuttgart.de/service/information/computerarbeitsplaetze/eugen-gruppenarbeit-mit-mobilen-geraeten/)
 * [Badische Landesbibliothek] (http://www.blb-karlsruhe.de/) – [denkBar](https://www.blb-karlsruhe.de/blb/blbhtml/benutzung/informationszentrum/allgemeine-auskunft.html#denkbar)
