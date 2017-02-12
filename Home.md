@@ -1,15 +1,11 @@
 Welcome to the PalMA wiki!
 ==========================
 
-FAQ English
------------
+FAQ
+---
 
-Please check the [[Frequently Asked Questions page|Frequently Asked Questions]].
-
-FAQ German
-----------
-
-Hier findet man häufige [[Fragen und Antworten]].
+Please check the [[Frequently Asked Questions page|Frequently Asked Questions]] (English) or the page
+[[Fragen und Antworten]] (German).
 
 ### Who uses PalMA?
 * [Mannheim University Library](http://www.bib.uni-mannheim.de/en/) / [Universitätsbibliothek Mannheim](http://www.bib.uni-mannheim.de/) – [PalMA](http://www.bib.uni-mannheim.de/arbeitsplaetze/palma-team-monitore/)
