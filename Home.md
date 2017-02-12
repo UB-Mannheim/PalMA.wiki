@@ -75,7 +75,7 @@ Ein Fehler, der erst in neueren Versionen behoben ist, bewirkt,
 dass eine Instanz des Programms kein zweites Fenster mit einer
 neuen URL laden kann.
 
-Abhilfe: In der Konfigurationsdatei `settings/dwb/settings` eine Zeile mit `single-instance=false` ergänzen, dann umgeht man dieses Problem und jedes Fenster nutzt eine eigene Programminstanz. 
+Abhilfe: In der Konfigurationsdatei `settings/dwb/settings` eine Zeile mit `single-instance=false` ergänzen, dann umgeht man dieses Problem und jedes Fenster nutzt eine eigene Programminstanz.
 
 ###Wie kann man in der screensaver.php je nach palma*png unterschiedliche Positionen für den QR Code festlegen?
 
@@ -181,7 +181,8 @@ Bildschirmfreigabe ohne Zoom ist aber möglich.
 
 Anders sieht das mit dem Raspberry Pi 2 aus. Dank 1 GB RAM und einem
 900 MHz Quadcore-Prozessor läuft auch LibreOffice, und man kann eine
-vollwertige PalMA-Station damit betreiben.
+vollwertige PalMA-Station damit betreiben. Noch besser ist der schnellere
+Raspberry Pi 3 geeignet.
 
 Noch schneller und damit ebenfalls tauglich für PalMA ist der Raspberry Pi 3.
 
@@ -192,6 +193,10 @@ Der MINIX NEO X8-H Plus beherrscht laut Datenblatt auch 4K Auflösungen
 (zumindest mit 30 Hz), hat 2 GB RAM und ist noch schneller als der
 Raspberry Pi 2. Tests mit Linux und PalMA stehen noch aus.
 
+Der [ODROID C2](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G145457216438)
+ist ähnlich wie der Raspberry Pi 3 (gleiches Gehäuse),
+aber noch etwas schneller. Er unterstützt 4K Auflösung und CEC und
+läuft mit Ubuntu. PalMA lässt sich damit gut und preisgünstig betreiben.
 
 ###Was ist mit AirPlay oder Miracast?
 AirPlay ist der von Apple entwickelte Standard für Mirroring per WLAN,
