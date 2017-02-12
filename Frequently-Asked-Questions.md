@@ -1,5 +1,5 @@
 Frequently Asked Questions
---------------------------
+==========================
 
 * [How secure is PalMA?](#how-secure-is-palma)
 * [Once in a while, the PalMA device will not start or suddenly stop responding. Why?](#once-in-a-while-the-palma-device-will-not-start-or-suddenly-stop-responding-why)
