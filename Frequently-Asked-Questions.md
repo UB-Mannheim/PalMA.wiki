@@ -152,7 +152,9 @@ With the [Raspberry Pi
 2](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/), it's quite
 another story: With a full gigabyte of RAM and a 900 MHz quad core CPU, these
 machines can not only run LibreOffice but serve as a full-fledged PalMA
-station. The latest model Raspberry Pi 3 is even better.
+station. The latest model 
+[Raspberry Pi 3](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
+is even better.
 
 All currently available models of the Raspberry Pi family are limited to Full
 HD (which is quite sufficient for most use cases). The [MINIX NEO X8-H
@@ -164,7 +166,7 @@ a PalMA station.
 [ODROID C2](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G145457216438)
 is similar to Raspberry Pi 3 (same case), but a bit faster.
 In addition it supports 4K resolution and CEC.
-ODROID c2 runs Ubuntu and is a good inexpensive platform for PalMA.
+ODROID C2 runs Ubuntu and is a good inexpensive platform for PalMA.
 
 
 
