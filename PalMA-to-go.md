@@ -3,10 +3,10 @@ PalMA to Go is a way to use PalMA from a USB stick, so you can take it wherever 
 
 # Installation
 In order to use PalMA to Go you'll need to install [Portable Virtual Box](http://www.vbox.me/) on a USB drive with at least 8 GB storage.
-Next you need to create an image of a Linux machine (we recommend Debian) and install PalMA on it just as you would on a real machine. However, instead of the normal script, you would need to add the script "palma2go" in `/etc/init.d`.
+Next you need to create an image of a Linux machine (we recommend Debian) and [install PalMA](https://github.com/UB-Mannheim/PalMA/blob/master/INSTALL.md) on it just as you would on a real machine. However, instead of the normal script, you would need to add the script `palma2go `in `/etc/init.d` and grant it sufficient privileges.
 
 # Requirements
-To start PalMA 2 Go you will need administrator privileges on your Windows machine.
+To start PalMA 2 Go you will need administrator privileges on the Windows machine the USB is plugged in to.
 
 Your computer must be connected to the internet. The virtual machine (guest) needs to use the network adapters of your computer (host). To enable this please allow Portable VirtualBox to install the respective Oracle modules at startup, if they are not already available on the host. They will automatically be removed from your machine after usage.
 
@@ -17,10 +17,9 @@ When exiting Portable VirtualBox, please wait for it to close and uninstall said
 Please do not unplug the usb drive while virtual machines are running!
 
 # Usage
-PalMA to Go can be used just like a normal PalMA installation. However, users can only connect via IP address, since a reverse DNS lookup has not been implemented yet. PIN and IP are available in the help section of PalMA. Also the desktop sharing is little bit different to a normal PalMA, since a preconfigured VNC software cannot be provided.
+PalMA to Go can be used just like a normal PalMA installation. However, users can only connect via IP address. PIN and IP are available in the help section of PalMA. Also the desktop sharing is little bit different to a normal PalMA, since a preconfigured VNC software cannot be provided.
 
-To share your desktop you will need to download, install und setup a VNC
-software. The installer files can be downloaded from the help section of PalMA.
+To share your desktop you will need to download, install und setup a VNC software. The installer files can be downloaded from the help section of PalMA.
 
 ## Desktop sharing on Windows
 Launch the downloaded file, under "Select Components" choose "UlraVNC Server Only" and finish the installation. Start "UltraVNC Server" from your Windows programs. In the lower right corner (systray) an icon with an eye appears. Right click in the icon, choose "Add New Client" and fill the field "host" with the IP adress of the PalMA station.
