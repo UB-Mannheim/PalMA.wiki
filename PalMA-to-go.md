@@ -3,7 +3,7 @@ PalMA to Go is a way to use PalMA from a USB stick, so you can take it wherever 
 
 # Installation
 In order to use PalMA to Go you'll need to install [Portable Virtual Box](http://www.vbox.me/) on a USB drive with at least 8 GB storage.
-Next you need an image of a Linux machine. You can create one yourself, install normal PalMA on it and add a script (link -TODO) under /etc/init.d or use our preconfigured Debian machine, that we also provide as a virtual appliance archive (ova) that you can run with any virtualization software (e.g. VirtualBox or VMware Player).
+Next you need an image of a Linux machine. You can create one yourself, install normal PalMA on it and add a script (link -TODO) under `/etc/init.d` or use our preconfigured Debian machine, that we provide as a virtual appliance archive. Import the ova-File to your Portable Virtual Box.
 With the login/password combination "palma/palma" you can log in to the Debian system.
 
 # Requirements
