@@ -4,6 +4,7 @@ PalMA to Go is a way to use PalMA from a USB stick, so you can take it wherever 
 # Installation
 In order to use PalMA to Go you'll need to install [Portable Virtual Box](http://www.vbox.me/) on a USB drive with at least 8 GB storage.
 Next you need to create an image of a Linux machine (we recommend Debian) and [install PalMA](https://github.com/UB-Mannheim/PalMA/blob/master/INSTALL.md) on it just as you would on a real machine. However, instead of the normal script, you would need to add the script `palma2go `in `/etc/init.d` and grant it sufficient privileges.
+In order to be able to display the virtual PalMA machine in fullscreen you need to [install virtualbox guest additions](https://www.linuxbabe.com/debian/install-virtualbox-guest-additions-debian-9-stretch).
 
 # Requirements
 To start PalMA 2 Go you will need administrator privileges on the Windows machine the USB is plugged in to.
