@@ -8,7 +8,9 @@ Next you need to create an image of a Linux machine (we recommend Debian) and [i
 
 As another difference you also do not need to configure your own `palma.ini`, because it is generated from `examples/p2g.ini` and automatically inserts the stations' IP address. You can however customize theme, name and so on by editing `p2g.ini`.
 
-Please make sure that the script for PalMA to Go can be executed: `chmod +x /var/www/html/scripts/palma2go`.
+Please make sure that all the scripts for PalMA and PalMA to Go can be executed and have the right owner:
+`chmod +x /var/www/html/scripts/*`
+`chown -R www-data:www-data /var/www/`
 
 In order to be able to display the virtual PalMA machine in fullscreen you need to [install virtualbox guest additions](https://www.linuxbabe.com/debian/install-virtualbox-guest-additions-debian-9-stretch).
 
