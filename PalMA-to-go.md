@@ -5,7 +5,8 @@ PalMA to Go is a way to use PalMA from a USB stick, so you can take it wherever 
 In order to use PalMA to Go you'll need to install [Portable Virtual Box](http://www.vbox.me/) on a USB drive with at least 8 GB storage.
 
 Next you need to create an image of a Linux machine (we recommend Debian) and [install PalMA](https://github.com/UB-Mannheim/PalMA/blob/master/INSTALL.md) on it just as you would on a real machine. However, instead of the normal `palma.service`, you would need to copy `palma2go.service` to `/etc/systemd/system`.
-Also you do not need to configure your own `palma.ini`, because it is generated from `scripts/p2g.ini` and automatically inserts the stations' IP address. You can however customize theme, name and so on by editing `p2g.ini`.
+Please make sure that the script for PalMA to Go can be executed: `chmod +x /var/www/html/scripts/palma2go` 
+Also you do not need to configure your own `palma.ini`, because it is generated from `examples/p2g.ini` and automatically inserts the stations' IP address. You can however customize theme, name and so on by editing `p2g.ini`.
 
 In order to be able to display the virtual PalMA machine in fullscreen you need to [install virtualbox guest additions](https://www.linuxbabe.com/debian/install-virtualbox-guest-additions-debian-9-stretch).
 
