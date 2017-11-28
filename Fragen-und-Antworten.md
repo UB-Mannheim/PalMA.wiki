@@ -1,11 +1,11 @@
 Fragen und Antworten (deutsch)
 ==============================
 
-##Wie sicher ist PalMA?
+## Wie sicher ist PalMA?
 
 PalMA wurde für den Einsatz in einem Intranet entwickelt, nicht für Rechnernetze mit direktem Zugang aus dem Internet. Ein typisches Umfeld ist das Campus-Netzwerk einer Universität, in dem Benutzer nur nach Anmeldung (über WLAN) Zugang haben. Jede unzulässige Nutzung könnte in einem derartigen Netzwerk über Protokolldateien und IP-Adresse einer Person oder einem festen Arbeitsplatz zugeordnet werden. Trotzdem versuchen wir, PalMA möglichst sicher zu programmieren. Beispielsweise wird der direkte Zugriff auf die Datenbank oder das Upload-Verzeichnis unterbunden, wenn der Webserver so konfiguriert ist, dass er die Datei .htaccess auswertet.
 
-##Die Desktopfreigabe nutzt nur einen kleinen Teil des PalMA-Monitors.
+## Die Desktopfreigabe nutzt nur einen kleinen Teil des PalMA-Monitors.
 Die Desktopfreigabe wird zunächst mit der Originalauflösung angezeigt.
 Im Extremfall eines kleinen Netbooks wären das 1024 x 600 Pixel,
 was auf dem PalMA-Monitor, der in der Regel mit FullHD = 1920 x 1080
@@ -26,7 +26,7 @@ die Auflösung ihres Bildschirms verändern, was auch zu besseren
 Ergebnissen führt.
 
 
-##Die PalMA-Station startet sporadisch nicht oder ist plötzlich nicht mehr ansprechbar.
+## Die PalMA-Station startet sporadisch nicht oder ist plötzlich nicht mehr ansprechbar.
 Mit schneller Hardware (bei uns Intel NUC) kann es vorkommen, dass der normalerweise installierte NetworkManager es nicht schafft, die Netzwerkverbindung beim Start korrekt aufzubauen.
 
 Wir haben bei uns das Paket network-manager entfernt
@@ -52,7 +52,7 @@ war dann natürlich nicht mehr erreichbar). Bei rund 30 Stationen kam das
 etwa einmal pro Woche vor.
 
 
-##PalMA zeigt nur ein Fenster mit einer URL.
+## PalMA zeigt nur ein Fenster mit einer URL.
 Dann ist eine ältere Version des Browsers `dwb` installiert.
 Ein Fehler, der erst in neueren Versionen behoben ist, bewirkt,
 dass eine Instanz des Programms kein zweites Fenster mit einer
@@ -60,7 +60,7 @@ neuen URL laden kann.
 
 Abhilfe: In der Konfigurationsdatei `settings/dwb/settings` eine Zeile mit `single-instance=false` ergänzen, dann umgeht man dieses Problem und jedes Fenster nutzt eine eigene Programminstanz.
 
-##Wie kann man in der screensaver.php je nach palma*png unterschiedliche Positionen für den QR Code festlegen?
+## Wie kann man in der screensaver.php je nach palma*png unterschiedliche Positionen für den QR Code festlegen?
 
 Die Datei `theme/ub-mannheim/lc/screensaver.php` lädt zwei Bilder im HTML-Body.
 Davon ist aber nur eines sichtbar. Jedes Bild hat eine eigene Id, bei uns "Variant1" und "Variant2".
@@ -79,7 +79,7 @@ aus einzelnen Text- und Grafikelementen aufbauen -
 das erleichtert die Positionierung von QR-Code und URL sehr.
 
 
-##Wie kann man eine PalMA-Station automatisch ein- und ausschalten?
+## Wie kann man eine PalMA-Station automatisch ein- und ausschalten?
 
 Ein Linux-Rechner lässt sich mit dem Befehl `poweroff` ausschalten.
 Man kann diesen Befehl zeitgesteuert durch `cron` aufrufen.
@@ -94,7 +94,7 @@ Linux-Rechner, der alle PalMA-Stationen nach bestimmten Regeln per
 Wake-on-LAN aufweckt.
 
 
-##Probleme durch abgezogene HDMI-Kabel
+## Probleme durch abgezogene HDMI-Kabel
 
 Abgezogene HDMI-Kabel sind leider eine Unsitte, die gelegentlich vorkommt.
 
@@ -144,7 +144,7 @@ wartet darauf, und startet erst dann neu.
 
 
 
-##Ist PalMA eine VNC Applikation?
+## Ist PalMA eine VNC Applikation?
 Technisch ist PalMA eine Web-Applikation, die eine ganze Reihe von anderen
 Linux-Applikationen verwendet, beispielsweise LibreOffice zur Anzeige von
 Office-Dokumenten. VNC wird verwendet, um Bildschirminhalte mitgebrachter
@@ -152,7 +152,7 @@ Geräte (hier insbesondere Notebooks mit Windows, Mac OS X und Linux)
 anzuzeigen.
 
 
-##Läuft PalMA auch auf ARM-basierten Mini-Rechnern?
+## Läuft PalMA auch auf ARM-basierten Mini-Rechnern?
 Im Vergleich zu Intel-basierten Mini-PCs benötigen ARM-basierte
 Mini-Rechner viel weniger elektrische Leistung, typisch 2 bis 5 Watt
 statt 10 Watt.
@@ -181,7 +181,7 @@ ist ähnlich wie der Raspberry Pi 3 (gleiches Gehäuse),
 aber noch etwas schneller. Er unterstützt 4K Auflösung und CEC und
 läuft mit Ubuntu. PalMA lässt sich damit gut und preisgünstig betreiben.
 
-##Was ist mit AirPlay oder Miracast?
+## Was ist mit AirPlay oder Miracast?
 AirPlay ist der von Apple entwickelte Standard für Mirroring per WLAN,
 Miracast bietet diese Funktionalität für Googles Android.
 
