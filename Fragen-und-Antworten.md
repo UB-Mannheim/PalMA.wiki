@@ -93,6 +93,13 @@ Die UB Mannheim verwendet auch hier `cfengine` auf einem durchlaufenden
 Linux-Rechner, der alle PalMA-Stationen nach bestimmten Regeln per
 Wake-on-LAN aufweckt.
 
+## Maximale Dateigröße beim Upload
+
+Beim Upload größerer Videos ist eine Änderung der PHP Konfiguration und die 
+Erhöhung des Wertes `max_filesize` nötig. Gleichzeitig ist es erforderlich, 
+das Maximum des Dropzone Konfigurationswertes auf den gleichen Wert zu ändern.
+Andernfalls kann es zu Wechselwirkungen zwischen den beiden Komponenten kommen
+und die Datei nicht erfolgreich von PalMA verarbeitet werden.
 
 ## Probleme durch abgezogene HDMI-Kabel
 
