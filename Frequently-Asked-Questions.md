@@ -122,6 +122,13 @@ morning, a continually running Linux server iterates through a list of all
 PalMA stations and wakes them up using Wake-on-LAN according to specific rules.
 
 
+## Maximum file size during upload
+
+When uploading larger videos is a change in the PHP configuration and the
+Increase of the value `max_filesize` necessary. At the same time it is necessary
+change the maximum of the Dropzone configuration value to the same value.
+Otherwise, interactions between the two components may occur
+and the file can not be processed successfully by PalMA.
 
 
 ## Is PalMA a VNC application?
