@@ -177,8 +177,10 @@ Raspberry Pi 3 geeignet.
 Noch schneller und damit ebenfalls tauglich für PalMA sind der Raspberry Pi 3 und
 der [Raspberry Pi 4](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/).
 
-Technisch sind alle aktuellen Modelle des Raspberry Pi auf Full HD
+Technisch sind alle älteren Modelle des Raspberry Pi auf Full HD
 Auflösungen beschränkt (was in den meisten Fällen ausreicht).
+Der Raspberry Pi 4 kann zwei 4K Monitore ansteuern und damit eine
+gute Plattform für PalMA.
 
 Der MINIX NEO X8-H Plus beherrscht laut Datenblatt auch 4K Auflösungen
 (zumindest mit 30 Hz), hat 2 GB RAM und ist noch schneller als der
