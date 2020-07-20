@@ -174,7 +174,8 @@ Anders sieht das mit dem Raspberry Pi 2 aus. Dank 1 GB RAM und einem
 vollwertige PalMA-Station damit betreiben. Noch besser ist der schnellere
 Raspberry Pi 3 geeignet.
 
-Noch schneller und damit ebenfalls tauglich für PalMA ist der Raspberry Pi 3.
+Noch schneller und damit ebenfalls tauglich für PalMA sind der Raspberry Pi 3 und
+der [Raspberry Pi 4](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/).
 
 Technisch sind alle aktuellen Modelle des Raspberry Pi auf Full HD
 Auflösungen beschränkt (was in den meisten Fällen ausreicht).
