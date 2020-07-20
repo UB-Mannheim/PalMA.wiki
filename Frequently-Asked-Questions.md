@@ -164,11 +164,14 @@ station. The latest models
 and [Raspberry Pi 4](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
 are even better.
 
-All currently available models of the Raspberry Pi family are limited to Full
-HD (which is quite sufficient for most use cases). The [MINIX NEO X8-H
-Plus](http://www.minix.com.hk/Products/NEO-X8-H-Plus-Android-TV.html) Android
-TV box is capable of 4K resolutions and with 2GB of RAM and 2GHz of CPU much
-faster than a Raspberry Pi. We are still investigating into using the NEO X8 as
+All older models of the Raspberry Pi family are limited to Full
+HD (which is quite sufficient for most use cases).
+The latest Raspberry Pi 4 supports up to two 4K displays and is therefore
+a good choice for PalMA.
+
+The [MINIX NEO X8-H Plus](http://www.minix.com.hk/Products/NEO-X8-H-Plus-Android-TV.html)
+Android TV box is capable of 4K resolutions and with 2GB of RAM and 2GHz of CPU
+faster than the older Raspberry Pi models. We did not succeed using the NEO X8 as
 a PalMA station.
 
 [ODROID C2](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G145457216438)
