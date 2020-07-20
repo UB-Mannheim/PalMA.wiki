@@ -159,9 +159,10 @@ With the [Raspberry Pi
 2](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/), it's quite
 another story: With a full gigabyte of RAM and a 900 MHz quad core CPU, these
 machines can not only run LibreOffice but serve as a full-fledged PalMA
-station. The latest model 
+station. The latest models 
 [Raspberry Pi 3](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
-is even better.
+and [Raspberry Pi 4](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
+are even better.
 
 All currently available models of the Raspberry Pi family are limited to Full
 HD (which is quite sufficient for most use cases). The [MINIX NEO X8-H
